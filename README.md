@@ -7,8 +7,8 @@ for semantic segmentation on NYUv2 and SUNRGB-D.
 
 ## Release status
 
-This source release is being prepared.
-Public source release is planned after manuscript acceptance.
+The PD-Adapter source code is available in this repository.
+Validation completed so far and remaining limitations are listed below.
 
 Completed checks:
 - Fresh-environment dependency installation and CUDA extension compilation.
